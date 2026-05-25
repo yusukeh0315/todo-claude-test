@@ -1,0 +1,7 @@
+node_modules
+dist
+screenshots
+verify.mjs
+.env
+.env.local
+*.local
